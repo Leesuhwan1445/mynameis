@@ -1,0 +1,16 @@
+깃허브 주소 : https://github.com/Leesuhwan1445
+
+
+주소 : https://leesuhwan1445.github.io/mynameis/
+
+
+
+자바스크립트 시계 코드 : 
+
+const watch = document.getElementById("watch")
+
+setInterval (() => {
+    const date = new Date()
+    let time = date.toLocaleTimeString()
+    watch.textContent = time
+    },1000 )
