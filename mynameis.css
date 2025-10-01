@@ -7,7 +7,7 @@ body {
   
   .container {
     max-width: 800px;
-    margin: 40px auto;
+    margin: 20px auto;
     background: white;
     padding: 20px;
     border-radius: 8px;
@@ -18,34 +18,51 @@ body {
     text-align: center;
     font-family: "궁서체";
     margin-bottom: 20px;
+    font-size: clamp(20px, 5vw, 36px);
   }
   
   h2 {
     border: 1px solid black;
-    max-width: 600px;
+    max-width: 90%; 
     margin: 20px auto;
     text-align: center;
     border-radius: 8px;
     background-color: cornflowerblue;
     color: white;
     padding: 8px;
+    font-size: clamp(16px, 4vw, 22px);
   }
   
   p {
     background-color: aliceblue;
-    max-width: 600px;
+    max-width: 90%;
     margin: 10px auto;
     padding: 10px;
     border-radius: 6px;
+    font-size: clamp(14px, 3vw, 18px);
   }
   
   img {
-    width: 300px;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
     border: 1px solid black;
     border-radius: 8px;
     margin: 20px 0;
   }
-
-  .nowWatch{
+  
+  .nowWatch {
     text-align: center;
+    font-size: clamp(16px, 4vw, 22px);
+    margin: 10px 0;
+  }
+  
+  @media (max-width: 600px) {
+    .container {
+      margin: 10px;
+      padding: 15px;
+    }
+    body {
+      border: none;
+    }
   }
